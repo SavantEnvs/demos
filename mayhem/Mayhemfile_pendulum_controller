@@ -1,0 +1,6 @@
+project: savantenvs/demos
+target: pendulum-controller
+cmds:
+  - cmd: /mayhem/fuzz_pendulum_controller
+    libfuzzer: true
+    timeout: 10

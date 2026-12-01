@@ -1,0 +1,6 @@
+project: savantenvs/demos
+target: image-type-adapter
+cmds:
+  - cmd: /mayhem/fuzz_image_type_adapter
+    libfuzzer: true
+    timeout: 10
